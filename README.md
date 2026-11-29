@@ -12,7 +12,7 @@ Used SUM, COUNT, and AVERAGE to calculate product price statistics.
 
 Used MIN and MAX to find the lowest and highest product prices.
 
-Used IF to categorize products into High Price and Standard Price in a newly created coloumn.
+Used IF to categorize products into High Price and Standard Price in a newly created coloumn "Price Range".
 
 Used SUMIF to calculate the total price of Electronics products.
 
